@@ -11,11 +11,10 @@ Team links :
 
 # Inter servers functionnalities
 
-# Skillcamp community server
+## account functionnality
+
+# Skillcamp community server functionnalities
 
 ## Inhouse functionnality
 
-It is basically a bunch of commands
-
-
-# Skillcamp teams server
+# Skillcamp teams server functionnalities
