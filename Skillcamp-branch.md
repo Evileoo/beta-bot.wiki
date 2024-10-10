@@ -1,4 +1,4 @@
-# Presentation
+# Team presentation
 
 Skillcamp is a French League of Legends Esport team
 
