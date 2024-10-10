@@ -24,3 +24,7 @@ The bot is in development, there's nothing here yet
 ### Inhouse functionnality
 
 ## Skillcamp teams server functionnalities
+
+### matches organization
+
+### team management
