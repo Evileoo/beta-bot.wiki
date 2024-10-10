@@ -11,6 +11,8 @@ All commands made for their discords are related to League of Legends and to mat
 
 # Deployed
 
+The bot is in development, there's nothing here yet
+
 # Undeployed
 
 ## Inter servers functionnalities
