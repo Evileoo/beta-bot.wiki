@@ -9,12 +9,16 @@ All commands made for their discords are related to League of Legends and to mat
 - Youtube : 
 - Twitch : 
 
-# Inter servers functionnalities
+# Deployed
 
-## account functionnality
+# Undeployed
 
-# Skillcamp community server functionnalities
+## Inter servers functionnalities
 
-## Inhouse functionnality
+### account functionnality
 
-# Skillcamp teams server functionnalities
+## Skillcamp community server functionnalities
+
+### Inhouse functionnality
+
+## Skillcamp teams server functionnalities
